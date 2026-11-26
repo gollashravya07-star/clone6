@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 edit1
 edit3
+=======
+edit1edit2
+>>>>>>> cd75a2f (save local changes to edit1.txt)
